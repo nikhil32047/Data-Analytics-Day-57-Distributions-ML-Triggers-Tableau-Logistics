@@ -1,0 +1,61 @@
+Data Analytics Lessons
+
+🔹 Lesson 1: Statistical Distributions
+========================================
+Summary:
+---------
+Distributions describe how data points are spread.
+Common ones: Normal, Poisson, Binomial, Exponential.
+Useful for risk modeling, predictions, simulations.
+
+Example:
+Customer arrival times at a helpdesk often follow a Poisson distribution.
+
+
+🔹 Lesson 2: Introduction to Machine Learning (Scikit-learn)
+========================================================
+Summary:
+--------
+Scikit-learn is the most popular ML library in Python.
+Supports classification, regression, clustering, preprocessing.
+Minimal code → fast experimentation.
+
+Example:
+Predicting loan approvals using logistic regression in just a few lines of scikit-learn code.
+
+
+🔹 Lesson 3: SQL Triggers
+=========================
+Summary:
+---------
+Triggers are special procedures that run automatically when an event occurs.
+Examples: BEFORE INSERT, AFTER UPDATE.
+Helps maintain audit logs and data integrity.
+
+Example:
+Log every employee salary change in an audit table automatically with a trigger.
+
+
+🔹 Lesson 4: Tableau – Maps & Geospatial Analysis
+===============================================
+Summary:
+---------
+Visualize data by geography (states, cities, countries).
+Detect regional trends and clusters.
+Common in logistics, sales, healthcare.
+
+Example:
+A retail company maps sales by city to identify high-demand regions.
+
+
+🔹 Lesson 5: Case Study – Logistics Analytics
+===========================================
+Summary:
+--------
+Goal: Optimize delivery routes & fuel consumption.
+Data: GPS coordinates, traffic data, delivery times.
+Techniques: SQL triggers for logging, scikit-learn for route prediction, Tableau maps for visualization.
+
+Example:
+A courier company saved 12% fuel costs by analyzing delivery patterns.
+
